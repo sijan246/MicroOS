@@ -1,13 +1,19 @@
-Install micro python first otherwise it doesn't work.
+This is a simple Operating System for your esp32 
+micropython project from which you can explore your python
+script without any PC or Mobile. This works in Micro python.
+It supports full wifi controll , intrigued keyboard and 5 button for navigation. 
 
-See the official page of micropython.
 
-After installing the firmware You need copy main.py on your board. 
+# Install micro python first otherwise it doesn't work.
 
-You need to connect a ssd1306 OLED display and 5 button.
+# See the official page of micropython for installation.
 
-You can explore the pin number in main.py 🗃️🗄️🗄️ 
+# After installing the firmware You need copy main.py on your board. 
 
-this project allows you to change and explore all your script without any PC or Mobile. 
+# You need to connect a ssd1306 OLED display and 5 button.
 
-you can control your Marauder flipper version (by justcallmekoko) from it 
+# You can explore the pin number in main.py 🗃️🗄️🗄️ 
+
+# this project allows you to change and explore all your script without any PC or Mobile. 
+
+# you can control your Marauder flipper version (by justcallmekoko) from it 
