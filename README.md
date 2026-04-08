@@ -1,7 +1,7 @@
-This is a simple Operating System for your esp32 
+_This is a simple Operating System for your esp32 
 micropython project from which you can explore your python
 script without any PC or Mobile. This works in Micro python.
-It supports full wifi controll , intrigued keyboard and 5 button for navigation. 
+It supports full wifi controll , intrigued keyboard and 5 button for navigation._
 
 
 # Install micro python first otherwise it doesn't work.
